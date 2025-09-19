@@ -61,7 +61,9 @@ export default function Home() {
         <main className={styles.main}>
           <div className={styles.about}>
             <div className={styles.aboutItems}>
-              <span className={styles.aboutText}>O Poketismo surgiu para facilitar e agilizar processos de planejamento e levantamento de requisitos de seus usuários, de forma completa e gratuíta para todas sua funções. O projeto possui serviços pagos, porém suas funcionalidades são todas</span><span className={styles.highlight}> gratuítas</span>
+              <div>
+                <span className={styles.aboutText}>O Poketismo surgiu para facilitar e agilizar processos de planejamento e levantamento de requisitos de seus usuários, de forma completa e gratuíta para todas sua funções. O projeto possui serviços pagos, porém suas funcionalidades são todas</span><span className={styles.highlight}> gratuítas</span>
+              </div>
             </div>
           </div>
           <button onClick={openModal} className={styles.button}>
