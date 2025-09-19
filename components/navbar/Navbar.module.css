@@ -1,0 +1,37 @@
+/* Navbar.module.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  color: white;
+  height: 100px;
+  padding: 10px 20px;
+}
+
+.logobar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navLinks {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.navLinks li a {
+  color: white;
+  text-decoration: none;
+}
+
+.navLinks li a:hover {
+  text-decoration: underline;
+}
